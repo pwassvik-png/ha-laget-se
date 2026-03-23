@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Logga in på laget.se",
+        "description": "Ange dina inloggningsuppgifter för laget.se. Samma som du använder i appen eller på webben.",
+        "data": {
+          "email": "E-postadress",
+          "password": "Lösenord"
+        }
+      },
+      "teams": {
+        "title": "Välj lag",
+        "description": "Hittade {team_count} lag kopplade till ditt konto. Välj vilka du vill följa i Home Assistant.",
+        "data": {
+          "team_ids": "Lag"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Uppdatera inloggningsuppgifter",
+        "description": "Dina inloggningsuppgifter för laget.se är inte längre giltiga. Ange nya uppgifter.",
+        "data": {
+          "email": "E-postadress",
+          "password": "Lösenord"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Fel e-postadress eller lösenord",
+      "cannot_connect": "Kunde inte ansluta till laget.se",
+      "unknown": "Ett oväntat fel uppstod"
+    },
+    "abort": {
+      "already_configured": "Kontot är redan konfigurerat",
+      "reauth_successful": "Inloggningsuppgifterna har uppdaterats"
+    }
+  }
+}

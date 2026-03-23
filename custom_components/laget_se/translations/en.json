@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Log in to laget.se",
+        "description": "Enter your laget.se credentials. Use the same email and password as in the app or on the website.",
+        "data": {
+          "email": "Email address",
+          "password": "Password"
+        }
+      },
+      "teams": {
+        "title": "Select teams",
+        "description": "Found {team_count} teams linked to your account. Select which teams to follow in Home Assistant.",
+        "data": {
+          "team_ids": "Teams"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Update credentials",
+        "description": "Your laget.se credentials are no longer valid. Please enter new credentials.",
+        "data": {
+          "email": "Email address",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid email or password",
+      "cannot_connect": "Could not connect to laget.se",
+      "unknown": "An unexpected error occurred"
+    },
+    "abort": {
+      "already_configured": "Account is already configured",
+      "reauth_successful": "Credentials have been updated"
+    }
+  }
+}

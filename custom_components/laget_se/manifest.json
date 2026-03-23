@@ -1,0 +1,15 @@
+{
+  "domain": "laget_se",
+  "name": "laget.se",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/your-repo/ha-laget-se",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/your-repo/ha-laget-se/issues",
+  "requirements": [
+    "aiohttp>=3.8.0",
+    "beautifulsoup4>=4.12.0"
+  ],
+  "version": "1.0.0"
+}
